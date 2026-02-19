@@ -1,0 +1,40 @@
+#include <iostream>
+using namespace std;
+int main(){
+	double num1,num2;
+	
+	cout<<"Ingrese el primer número: ";
+	cin>>num1;
+	cout<<"Ingrese el segundo número: ";
+	cin>>num2;
+	
+	double suma=num1+num2;
+	double resta=num1-num2;
+	double multiplicacion=num1*num2;
+	
+	cout<<"\nResultados:"<<endl;
+	cout<<"suma:"<<suma<<endl;
+	cout<<"Resta (num1-num2):"<<resta<<endl;
+	cout<<"Multiplicacion:"<<multiplicacion<<endl;
+	
+	if (num2 !=0){
+	double division=num1/num2;
+	cout<<"division(num1/num2):"<<division<<endl;
+	
+	int ent1=static_cast<int>(num1);
+	int ent2=static_cast<int>(num2);
+	if (ent2 !=0){
+	int modulo=ent1%ent2;
+	cout<<"Modulo (entero de num1%entero de num2):"<<modulo<<endl;
+    }else{
+	
+	cout<<"Modulo: No se puede calcular con segundo numero entero 0"<<endl;
+    }
+    }else{
+	
+	cout<<"División y modulo: No se pueden calcular con segundo numero 0"<<endl;
+  }
+  return = 0
+    }
+	
+	retur
